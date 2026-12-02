@@ -64,6 +64,11 @@ spec:
           name: {{ $name }}-config
           namespace: {{ $operatorNs }}
           key: port
+    {{- if $value.sslConnection }}
+    sslConnection:
+      enabled: {{ $value.sslConnection.enabled }}
+      skip-verify: {{ $value.sslConnection.skipVerify }}
+    {{- end }}
   {{- with $value.namespaceFilters }}
   namespaceFilters:
     {{- . | toYaml | nindent 4 }}

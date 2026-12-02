@@ -1,6 +1,6 @@
 # db-operator
 
-![Version: 4.1.0](https://img.shields.io/badge/Version-4.1.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.47.0](https://img.shields.io/badge/AppVersion-2.47.0-informational?style=flat-square)
+![Version: 4.1.1](https://img.shields.io/badge/Version-4.1.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.47.0](https://img.shields.io/badge/AppVersion-2.47.0-informational?style=flat-square)
 
 This operator lets you manage databases in a Kubernetes native way, even if they are not deployed to Kubernetes
 
@@ -8,7 +8,7 @@ This operator lets you manage databases in a Kubernetes native way, even if they
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | Nikolai Rodionov | <allanger@posteo.com> | <https://allanger.xyz> |
 
@@ -81,4 +81,3 @@ Kubernetes: `>= 1.34-prerelease`
 | tolerations | list | `[]` |  |
 | secrets.gsql | object | `{}` |  |
 | serviceMonitor.enabled | bool | `false` |  |
-
