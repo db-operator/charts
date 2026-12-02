@@ -1,0 +1,29 @@
+dbinstances:
+  instance1:
+    engine: postgres
+    monitoring:
+      enabled: false
+    secrets:
+      adminUser: admin
+      adminPassword: IamAdmin
+    sslConnection:
+      enabled: true
+  instance2:
+    engine: postgres
+    monitoring:
+      enabled: false
+    secrets:
+      adminUser: admin
+      adminPassword: IamAdmin
+    sslConnection:
+      skipVerify: true
+  instance3:
+    engine: postgres
+    monitoring:
+      enabled: false
+    secrets:
+      adminUser: admin
+      adminPassword: IamAdmin
+    sslConnection:
+      skipVerify: true
+      enabled: true
