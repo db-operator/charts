@@ -66,8 +66,8 @@ spec:
           key: port
     {{- if $value.sslConnection }}
     sslConnection:
-      enabled: {{ $value.sslConnection.enabled }}
-      skip-verify: {{ $value.sslConnection.skipVerify }}
+      enabled: {{ $value.sslConnection.enabled | default "false" }}
+      skip-verify: {{ $value.sslConnection.skipVerify | default "false" }}
     {{- end }}
   {{- with $value.namespaceFilters }}
   namespaceFilters:
